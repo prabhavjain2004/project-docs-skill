@@ -1,0 +1,7 @@
+{
+  "name": "project-docs",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Interviews you about a product, then writes a structured, traceable documentation set for AI coding agents.",
+  "author": { "name": "Prabhav Jain" }
+}

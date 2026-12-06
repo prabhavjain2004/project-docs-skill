@@ -1,0 +1,12 @@
+{
+  "name": "project-docs-skill",
+  "description": "A skill that writes structured documentation for AI coding agents.",
+  "owner": { "name": "Prabhav Jain" },
+  "plugins": [
+    {
+      "name": "project-docs",
+      "source": "./",
+      "description": "Structured project documentation for AI coding agents."
+    }
+  ]
+}
