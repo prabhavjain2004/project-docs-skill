@@ -6,6 +6,8 @@
     {
       "name": "project-docs",
       "source": "./",
+      "category": "documentation",
+      "keywords": ["documentation", "prd", "architecture", "agents-md", "claude-md"],
       "description": "Structured project documentation for AI coding agents."
     }
   ]

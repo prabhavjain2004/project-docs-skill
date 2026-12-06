@@ -8,7 +8,36 @@ See what the structure looks like: [project-docs-example](https://github.com/pra
 
 ## Install
 
-Copy the `skills/project-docs/` folder into your tool's skills folder.
+### Option 1: skills CLI (any agent)
+
+Needs Node.js. It asks which coding agents to install for.
+
+```bash
+npx skills add prabhavjain2004/project-docs-skill
+```
+
+Add `-g` to make it available in all projects.
+
+### Option 2: GitHub CLI
+
+Needs a recent version of `gh`.
+
+```bash
+gh skill install prabhavjain2004/project-docs-skill project-docs --agent claude-code --scope user
+```
+
+Replace `claude-code` with `codex`, `cursor` or `antigravity`.
+
+### Option 3: Claude Code plugin
+
+```
+/plugin marketplace add prabhavjain2004/project-docs-skill
+/plugin install project-docs@project-docs-skill
+```
+
+### Option 4: copy the folder
+
+Copy `skills/project-docs/` into your tool's skills folder.
 
 | Tool | For one project | For all projects |
 |---|---|---|
@@ -18,21 +47,6 @@ Copy the `skills/project-docs/` folder into your tool's skills folder.
 | Antigravity | `.agents/skills/` | `~/.gemini/config/skills/` |
 
 Paths can change between versions, so check your tool's documentation if the skill does not appear.
-
-For example, for Codex across all projects:
-
-```bash
-git clone https://github.com/prabhavjain2004/project-docs-skill.git
-mkdir -p ~/.agents/skills
-cp -r project-docs-skill/skills/project-docs ~/.agents/skills/
-```
-
-Claude Code users can instead install it as a plugin:
-
-```
-/plugin marketplace add prabhavjain2004/project-docs-skill
-/plugin install project-docs@project-docs-skill
-```
 
 ## Use
 

@@ -1,5 +1,6 @@
 ---
 name: project-docs
+license: MIT
 description: Interview the user about a software product and write a structured documentation set for AI coding agents (AGENTS.md, CLAUDE.md, PRD, HLD, tech approach, UI/UX, progress, rules, braindump, glossary) with shared P.T.S IDs. Use whenever the user wants to plan or document a new project before building it, set up docs, AGENTS.md or CLAUDE.md for an existing codebase, write a PRD or architecture docs, or says the AI keeps losing context or guessing about their project, even if they do not name this skill.
 ---
 
